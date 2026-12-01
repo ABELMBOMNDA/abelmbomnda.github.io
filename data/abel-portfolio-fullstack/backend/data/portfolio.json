@@ -1,17 +1,41 @@
 {
   "navLinks": [
-    { "id": "home", "label": "Home" },
-    { "id": "about", "label": "About" },
-    { "id": "skills", "label": "Skills" },
-    { "id": "projects", "label": "Projects" },
-    { "id": "experience", "label": "Experience" },
-    { "id": "education", "label": "Education" },
-    { "id": "achievements", "label": "Achievements" },
-    { "id": "contact", "label": "Contact" }
+    {
+      "id": "home",
+      "label": "Home"
+    },
+    {
+      "id": "about",
+      "label": "About"
+    },
+    {
+      "id": "skills",
+      "label": "Skills"
+    },
+    {
+      "id": "projects",
+      "label": "Projects"
+    },
+    {
+      "id": "experience",
+      "label": "Experience"
+    },
+    {
+      "id": "education",
+      "label": "Education"
+    },
+    {
+      "id": "achievements",
+      "label": "Achievements"
+    },
+    {
+      "id": "contact",
+      "label": "Contact"
+    }
   ],
   "hero": {
     "name": "Abel Mbomnda",
-    "role": "Computer Science Student | Aspiring Software Developer",
+    "role": "Computer Science Student | Software Engineer",
     "tagline": "Building polished digital experiences with structure, clarity, and technical ambition.",
     "intro": "I create clean, modern, and purposeful projects that blend software development, problem solving, and strong presentation. My goal is to keep growing as a developer while building work that feels professional and memorable.",
     "image": "/abel-profile.jpg",
@@ -27,116 +51,139 @@
     ]
   },
   "skills": [
-  {
-    "title": "Programming Languages",
-    "items": [
-      "JavaScript",
-      "Python",
-      "C++",
-      "Kotlin",
-      "SQL",
-      "HTML",
-      "CSS"
-    ]
-  },
-  {
-    "title": "Web & Software Development",
-    "items": [
-      "React",
-      "Vite",
-      "Node.js",
-      "Express",
-      "REST APIs",
-      "Responsive Design"
-    ]
-  },
-  {
-    "title": "Mobile Development",
-    "items": [
-      "Android Studio",
-      "Jetpack Compose",
-      "Kotlin",
-      "Android SDK"
-    ]
-  },
-  {
-    "title": "Databases",
-    "items": [
-      "MySQL",
-      "SQLite",
-      "Database Design",
-      "ERD Modeling",
-      "Database Normalization"
-    ]
-  },
-  {
-    "title": "Networking & Cybersecurity",
-    "items": [
-      "TCP/IP",
-      "WebSockets",
-      "Client-Server Architecture",
-      "Network Troubleshooting",
-      "Cybersecurity Fundamentals"
-    ]
-  },
-  {
-    "title": "Tools & Platforms",
-    "items": [
-      "Git",
-      "GitHub",
-      "Bitbucket",
-      "VS Code",
-      "Vercel",
-      "Railway",
-      "WordPress"
-    ]
-  },
-  {
-    "title": "Professional Skills",
-    "items": [
-      "Team Leadership",
-      "Problem Solving",
-      "Technical Communication",
-      "Teamwork",
-      "English",
-      "French"
-    ]
-  }
-],
+    {
+      "title": "Programming Languages",
+      "items": [
+        "JavaScript",
+        "Python",
+        "C++",
+        "Kotlin",
+        "SQL",
+        "HTML",
+        "CSS"
+      ]
+    },
+    {
+      "title": "Web & Software Development",
+      "items": [
+        "React",
+        "Vite",
+        "Node.js",
+        "Express",
+        "REST APIs",
+        "Responsive Design"
+      ]
+    },
+    {
+      "title": "Mobile Development",
+      "items": [
+        "Android Studio",
+        "Jetpack Compose",
+        "Kotlin",
+        "Android SDK"
+      ]
+    },
+    {
+      "title": "Databases",
+      "items": [
+        "MySQL",
+        "SQLite",
+        "Database Design",
+        "ERD Modeling",
+        "Database Normalization"
+      ]
+    },
+    {
+      "title": "Networking & Cybersecurity",
+      "items": [
+        "TCP/IP",
+        "WebSockets",
+        "Client-Server Architecture",
+        "Network Troubleshooting",
+        "Cybersecurity Fundamentals"
+      ]
+    },
+    {
+      "title": "Tools & Platforms",
+      "items": [
+        "Git",
+        "GitHub",
+        "Bitbucket",
+        "VS Code",
+        "Vercel",
+        "Railway",
+        "WordPress"
+      ]
+    },
+    {
+      "title": "Professional Skills",
+      "items": [
+        "Team Leadership",
+        "Problem Solving",
+        "Technical Communication",
+        "Teamwork",
+        "English",
+        "French"
+      ]
+    }
+  ],
   "projects": [
-  {
-    "title": "NeuralCards",
-    "description": "An AI-powered flashcard application that automatically generates study materials, allowing students to create, organize and review personalized flashcards.",
-    "stack": ["React", "JavaScript", "Node.js", "Express", "MySQL", "OpenAI"],
-    "github": "",
-    "live": "",
-    "imageKey": "neuralcards"
-  },
-  {
-    "title": "Soccer DBMS",
-    "description": "A full-stack soccer database management system for managing teams, players, transfers, fixtures and match statistics using a normalized relational database.",
-    "stack": ["JavaScript", "HTML", "CSS", "MySQL", "REST API"],
-    "github": "https://github.com/ABELMBOMNDA/Soccer-DBMS",
-    "live": "",
-    "imageKey": "epl"
-  },
-  {
-    "title": "NutriTrack",
-    "description": "A mobile nutrition tracking application designed to help users monitor food consumption, calorie intake, hydration and personalized nutrition goals with persistent local data storage.",
-    "stack": ["Kotlin", "Jetpack Compose", "Android Studio"],
-    "github": "",
-    "live": "",
-    "imageKey": "nutritrack"
-  },
-  {
-    "title": "Campus Chat",
-    "description": "A real-time network messaging application that enables communication between multiple computers using client-server architecture and network protocols.",
-    "stack": ["JavaScript", "WebSockets", "TCP/IP", "Networking", "Client-Server Architecture"],
-    "github": "",
-    "live": "",
-    "imageKey": "campuschat"
-  }
-],
+    {
+      "title": "NeuralCards",
+      "description": "An AI-powered flashcard application that automatically generates study materials, allowing students to create, organize and review personalized flashcards.",
+      "stack": [
+        "React",
+        "JavaScript",
+        "Node.js",
+        "Express",
+        "MySQL",
+        "OpenAI"
+      ],
+      "github": "",
+      "live": "",
+      "imageKey": "neuralcards"
+    },
+    {
+      "title": "Soccer DBMS",
+      "description": "A full-stack soccer database management system for managing teams, players, transfers, fixtures and match statistics using a normalized relational database.",
+      "stack": [
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "MySQL",
+        "REST API"
+      ],
+      "github": "https://github.com/ABELMBOMNDA/Soccer-DBMS",
+      "live": "",
+      "imageKey": "epl"
+    },
+    {
+      "title": "NutriTrack",
+      "description": "A mobile nutrition tracking application designed to help users monitor food consumption, calorie intake, hydration and personalized nutrition goals with persistent local data storage.",
+      "stack": [
+        "Kotlin",
+        "Jetpack Compose",
+        "Android Studio"
+      ],
+      "github": "",
+      "live": "",
+      "imageKey": "nutritrack"
+    },
+    {
+      "title": "Campus Chat",
+      "description": "A real-time network messaging application that enables communication between multiple computers using client-server architecture and network protocols.",
+      "stack": [
+        "JavaScript",
+        "WebSockets",
+        "TCP/IP",
+        "Networking",
+        "Client-Server Architecture"
+      ],
+      "github": "",
+      "live": "",
+      "imageKey": "campuschat"
+    }
+  ],
   "experience": [
     {
       "title": "Salesperson",
@@ -175,13 +222,24 @@
       "school": "Towson University",
       "degree": "Bachelor of Science in Computer Science",
       "meta": "Expected May 2027 · Towson, MD",
-      "coursework": ["Data Structures & Algorithm Analysis", "Operating Systems", "JavaScript", "Principles of Computer Organization", "Introduction to Cyber Security"]
+      "coursework": [
+        "Data Structures & Algorithm Analysis",
+        "Operating Systems",
+        "JavaScript",
+        "Principles of Computer Organization",
+        "Introduction to Cyber Security"
+      ]
     },
     {
       "school": "Howard Community College",
       "degree": "Associate of Applied Science in Computer Science",
       "meta": "Graduated May 2025 · Columbia, MD · Schoenbrodt Honors Scholar",
-      "coursework": ["Python Programming", "Discrete Mathematics", "C++ Programming", "Computer Concepts"]
+      "coursework": [
+        "Python Programming",
+        "Discrete Mathematics",
+        "C++ Programming",
+        "Computer Concepts"
+      ]
     }
   ],
   "achievements": [
